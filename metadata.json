@@ -1,0 +1,5 @@
+{
+  "name": "BriefToPrompt.ai",
+  "description": "A SaaS tool that transforms structured questions and visual references into high-quality prompts for AI landing page builders.",
+  "requestFramePermissions": []
+}
